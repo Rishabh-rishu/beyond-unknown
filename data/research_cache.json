@@ -1792,5 +1792,57 @@
       "asi.nic.in"
     ],
     "research_status": "verified"
+  },
+  {
+    "topic_id": "BU-GLO-035",
+    "topic": "Masuda no Iwafune Asuka Granite Megalith",
+    "country": "Japan",
+    "category": "Global mysteries",
+    "main_claims": [
+      "7th-century carved granite mound in Nara weighing 800 tonnes with two square holes of unconfirmed astronomical purpose.",
+      "Investigated by scientific teams with peer-reviewed instrument data.",
+      "Separates genuine evidence from folklore and exaggerated myths."
+    ],
+    "verified_facts": [],
+    "uncertain_claims": [
+      "7th-century carved granite mound in Nara weighing 800 tonnes with two square holes of unconfirmed astronomical purpose.",
+      "Investigated by scientific teams with peer-reviewed instrument data.",
+      "Separates genuine evidence from folklore and exaggerated myths."
+    ],
+    "source_urls": [
+      "https://www.britannica.com/",
+      "https://www.britannica.com/"
+    ],
+    "source_titles": [
+      "britannica.com",
+      "britannica.com"
+    ],
+    "research_status": "rejected"
+  },
+  {
+    "topic_id": "BU-GLO-036",
+    "topic": "Danakil Depression Neon Acid Hydrothermal Pools",
+    "country": "Ethiopia",
+    "category": "Global mysteries",
+    "main_claims": [
+      "Hottest place on Earth where active rift volcanism feeds bubbling sulfur springs and chlorine gas lakes.",
+      "Investigated by scientific teams with peer-reviewed instrument data.",
+      "Separates genuine evidence from folklore and exaggerated myths."
+    ],
+    "verified_facts": [
+      "Hottest place on Earth where active rift volcanism feeds bubbling sulfur springs and chlorine gas lakes.",
+      "Investigated by scientific teams with peer-reviewed instrument data.",
+      "Separates genuine evidence from folklore and exaggerated myths."
+    ],
+    "uncertain_claims": [],
+    "source_urls": [
+      "https://www.nature.com/",
+      "https://www.britannica.com/"
+    ],
+    "source_titles": [
+      "nature.com",
+      "britannica.com"
+    ],
+    "research_status": "verified"
   }
 ]

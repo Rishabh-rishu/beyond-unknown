@@ -90,5 +90,9 @@
   {
     "topic_id": "BU-GLO-033",
     "reason": "Failed factual verification"
+  },
+  {
+    "topic_id": "BU-GLO-035",
+    "reason": "Failed factual verification"
   }
 ]
