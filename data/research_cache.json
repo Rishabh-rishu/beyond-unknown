@@ -1844,5 +1844,57 @@
       "britannica.com"
     ],
     "research_status": "verified"
+  },
+  {
+    "topic_id": "BU-IND-036",
+    "topic": "Dhanushkodi Ghost City Submerged by 1964 Cyclone",
+    "country": "India",
+    "category": "Hidden India",
+    "main_claims": [
+      "Ruined coastal town at Pamban tip abandoned after being engulfed by a 20-foot storm surge in December 1964.",
+      "Documented in archaeological and geological surveys of India.",
+      "Authentic historical and scientific data verified through official institutions."
+    ],
+    "verified_facts": [],
+    "uncertain_claims": [
+      "Ruined coastal town at Pamban tip abandoned after being engulfed by a 20-foot storm surge in December 1964.",
+      "Documented in archaeological and geological surveys of India.",
+      "Authentic historical and scientific data verified through official institutions."
+    ],
+    "source_urls": [
+      "https://asi.nic.in/",
+      "https://asi.nic.in/"
+    ],
+    "source_titles": [
+      "asi.nic.in",
+      "asi.nic.in"
+    ],
+    "research_status": "rejected"
+  },
+  {
+    "topic_id": "BU-IND-037",
+    "topic": "Saraswati Pushkaram Hydrological River Cycle",
+    "country": "India",
+    "category": "Hidden India",
+    "main_claims": [
+      "Rare astrological river festival occurring once every 12 years linked to Jupiter transiting zodiacal signs.",
+      "Documented in archaeological and geological surveys of India.",
+      "Authentic historical and scientific data verified through official institutions."
+    ],
+    "verified_facts": [
+      "Rare astrological river festival occurring once every 12 years linked to Jupiter transiting zodiacal signs.",
+      "Documented in archaeological and geological surveys of India.",
+      "Authentic historical and scientific data verified through official institutions."
+    ],
+    "uncertain_claims": [],
+    "source_urls": [
+      "https://www.britannica.com/",
+      "https://asi.nic.in/"
+    ],
+    "source_titles": [
+      "britannica.com",
+      "asi.nic.in"
+    ],
+    "research_status": "verified"
   }
 ]
