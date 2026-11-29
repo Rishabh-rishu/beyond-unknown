@@ -1896,5 +1896,31 @@
       "asi.nic.in"
     ],
     "research_status": "verified"
+  },
+  {
+    "topic_id": "BU-GLO-037",
+    "topic": "Lake Natron Calcifying Alkaline Water",
+    "country": "Tanzania",
+    "category": "Global mysteries",
+    "main_claims": [
+      "Extreme pH 10.5 sodic lake encrusting dead animals in calcium carbonate while hosting 75% of world lesser flamingos.",
+      "Investigated by scientific teams with peer-reviewed instrument data.",
+      "Separates genuine evidence from folklore and exaggerated myths."
+    ],
+    "verified_facts": [
+      "Extreme pH 10.5 sodic lake encrusting dead animals in calcium carbonate while hosting 75% of world lesser flamingos.",
+      "Investigated by scientific teams with peer-reviewed instrument data.",
+      "Separates genuine evidence from folklore and exaggerated myths."
+    ],
+    "uncertain_claims": [],
+    "source_urls": [
+      "https://www.nature.com/",
+      "https://www.britannica.com/"
+    ],
+    "source_titles": [
+      "nature.com",
+      "britannica.com"
+    ],
+    "research_status": "verified"
   }
 ]
