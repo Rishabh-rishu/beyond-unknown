@@ -1948,5 +1948,57 @@
       "asi.nic.in"
     ],
     "research_status": "verified"
+  },
+  {
+    "topic_id": "BU-GLO-038",
+    "topic": "Waitomo Glowworm Caves Bioluminescent Arachnocampa",
+    "country": "New Zealand",
+    "category": "Global mysteries",
+    "main_claims": [
+      "Limestone caverns illuminated by thousands of carnivorous fungus gnat larvae dangling sticky silk snares.",
+      "Investigated by scientific teams with peer-reviewed instrument data.",
+      "Separates genuine evidence from folklore and exaggerated myths."
+    ],
+    "verified_facts": [],
+    "uncertain_claims": [
+      "Limestone caverns illuminated by thousands of carnivorous fungus gnat larvae dangling sticky silk snares.",
+      "Investigated by scientific teams with peer-reviewed instrument data.",
+      "Separates genuine evidence from folklore and exaggerated myths."
+    ],
+    "source_urls": [
+      "https://www.britannica.com/",
+      "https://www.britannica.com/"
+    ],
+    "source_titles": [
+      "britannica.com",
+      "britannica.com"
+    ],
+    "research_status": "rejected"
+  },
+  {
+    "topic_id": "BU-GLO-039",
+    "topic": "Lalibela Rock-Hewn Churches Monolithic Basalt",
+    "country": "Ethiopia",
+    "category": "Global mysteries",
+    "main_claims": [
+      "12th-century churches carved entirely downwards into volcanic tuff, interconnected by underground trenches.",
+      "Investigated by scientific teams with peer-reviewed instrument data.",
+      "Separates genuine evidence from folklore and exaggerated myths."
+    ],
+    "verified_facts": [
+      "12th-century churches carved entirely downwards into volcanic tuff, interconnected by underground trenches.",
+      "Investigated by scientific teams with peer-reviewed instrument data.",
+      "Separates genuine evidence from folklore and exaggerated myths."
+    ],
+    "uncertain_claims": [],
+    "source_urls": [
+      "https://whc.unesco.org/en/list/18/",
+      "https://www.britannica.com/"
+    ],
+    "source_titles": [
+      "whc.unesco.org",
+      "britannica.com"
+    ],
+    "research_status": "verified"
   }
 ]
