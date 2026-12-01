@@ -2000,5 +2000,57 @@
       "britannica.com"
     ],
     "research_status": "verified"
+  },
+  {
+    "topic_id": "BU-IND-039",
+    "topic": "Mehrauli Yogmaya Ancient Shrine Alignment",
+    "country": "India",
+    "category": "Hidden India",
+    "main_claims": [
+      "One of the few surviving temples claimed from Mahabharata era surviving centuries of Delhi dynastic changes.",
+      "Documented in archaeological and geological surveys of India.",
+      "Authentic historical and scientific data verified through official institutions."
+    ],
+    "verified_facts": [],
+    "uncertain_claims": [
+      "One of the few surviving temples claimed from Mahabharata era surviving centuries of Delhi dynastic changes.",
+      "Documented in archaeological and geological surveys of India.",
+      "Authentic historical and scientific data verified through official institutions."
+    ],
+    "source_urls": [
+      "https://asi.nic.in/",
+      "https://asi.nic.in/"
+    ],
+    "source_titles": [
+      "asi.nic.in",
+      "asi.nic.in"
+    ],
+    "research_status": "rejected"
+  },
+  {
+    "topic_id": "BU-IND-040",
+    "topic": "Mawlynnong Cleanest Village Sacred Groves",
+    "country": "India",
+    "category": "Hidden India",
+    "main_claims": [
+      "Meghalaya village maintaining ancient Khasi customary laws on collective sanitization and community forests.",
+      "Documented in archaeological and geological surveys of India.",
+      "Authentic historical and scientific data verified through official institutions."
+    ],
+    "verified_facts": [
+      "Meghalaya village maintaining ancient Khasi customary laws on collective sanitization and community forests.",
+      "Documented in archaeological and geological surveys of India.",
+      "Authentic historical and scientific data verified through official institutions."
+    ],
+    "uncertain_claims": [],
+    "source_urls": [
+      "https://www.britannica.com/",
+      "https://asi.nic.in/"
+    ],
+    "source_titles": [
+      "britannica.com",
+      "asi.nic.in"
+    ],
+    "research_status": "verified"
   }
 ]
