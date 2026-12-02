@@ -2052,5 +2052,57 @@
       "asi.nic.in"
     ],
     "research_status": "verified"
+  },
+  {
+    "topic_id": "BU-GLO-040",
+    "topic": "Krubera Cave Deepest Subterranean Abyss",
+    "country": "Georgia",
+    "category": "Global mysteries",
+    "main_claims": [
+      "Over 2,197 meters deep cavern in the Arabika Massif requiring cave-divers to navigate submerged sumps.",
+      "Investigated by scientific teams with peer-reviewed instrument data.",
+      "Separates genuine evidence from folklore and exaggerated myths."
+    ],
+    "verified_facts": [],
+    "uncertain_claims": [
+      "Over 2,197 meters deep cavern in the Arabika Massif requiring cave-divers to navigate submerged sumps.",
+      "Investigated by scientific teams with peer-reviewed instrument data.",
+      "Separates genuine evidence from folklore and exaggerated myths."
+    ],
+    "source_urls": [
+      "https://www.britannica.com/",
+      "https://www.britannica.com/"
+    ],
+    "source_titles": [
+      "britannica.com",
+      "britannica.com"
+    ],
+    "research_status": "rejected"
+  },
+  {
+    "topic_id": "BU-GLO-041",
+    "topic": "Skaftafell Ice Caves Iceland Glacial Crystal Blue",
+    "country": "Iceland",
+    "category": "Global mysteries",
+    "main_claims": [
+      "Vatnajokull glacier tunnels formed by geothermal meltwater where compressed ice absorbs all colors except deep blue.",
+      "Investigated by scientific teams with peer-reviewed instrument data.",
+      "Separates genuine evidence from folklore and exaggerated myths."
+    ],
+    "verified_facts": [
+      "Vatnajokull glacier tunnels formed by geothermal meltwater where compressed ice absorbs all colors except deep blue.",
+      "Investigated by scientific teams with peer-reviewed instrument data.",
+      "Separates genuine evidence from folklore and exaggerated myths."
+    ],
+    "uncertain_claims": [],
+    "source_urls": [
+      "https://whc.unesco.org/en/list/1267/",
+      "https://www.britannica.com/"
+    ],
+    "source_titles": [
+      "whc.unesco.org",
+      "britannica.com"
+    ],
+    "research_status": "verified"
   }
 ]
