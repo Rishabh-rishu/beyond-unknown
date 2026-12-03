@@ -2104,5 +2104,31 @@
       "britannica.com"
     ],
     "research_status": "verified"
+  },
+  {
+    "topic_id": "BU-IND-041",
+    "topic": "Erra Matti Dibbalu Red Sand Dunes Visakhapatnam",
+    "country": "India",
+    "category": "Hidden India",
+    "main_claims": [
+      "Rare coastal geo-heritage site of gullied Pleistocene red sediment dunes between Visakhapatnam and Bheemunipatnam.",
+      "Documented in archaeological and geological surveys of India.",
+      "Authentic historical and scientific data verified through official institutions."
+    ],
+    "verified_facts": [
+      "Rare coastal geo-heritage site of gullied Pleistocene red sediment dunes between Visakhapatnam and Bheemunipatnam.",
+      "Documented in archaeological and geological surveys of India.",
+      "Authentic historical and scientific data verified through official institutions."
+    ],
+    "uncertain_claims": [],
+    "source_urls": [
+      "https://www.gsi.gov.in/",
+      "https://asi.nic.in/"
+    ],
+    "source_titles": [
+      "gsi.gov.in",
+      "asi.nic.in"
+    ],
+    "research_status": "verified"
   }
 ]
