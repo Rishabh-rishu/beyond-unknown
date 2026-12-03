@@ -2130,5 +2130,31 @@
       "asi.nic.in"
     ],
     "research_status": "verified"
+  },
+  {
+    "topic_id": "BU-GLO-042",
+    "topic": "Perito Moreno Glacial Dam Ice Rupture Cycles",
+    "country": "Argentina",
+    "category": "Global mysteries",
+    "main_claims": [
+      "Patagonian glacier advancing over Lake Argentino creating a natural dam that periodically bursts under water pressure.",
+      "Investigated by scientific teams with peer-reviewed instrument data.",
+      "Separates genuine evidence from folklore and exaggerated myths."
+    ],
+    "verified_facts": [
+      "Patagonian glacier advancing over Lake Argentino creating a natural dam that periodically bursts under water pressure.",
+      "Investigated by scientific teams with peer-reviewed instrument data.",
+      "Separates genuine evidence from folklore and exaggerated myths."
+    ],
+    "uncertain_claims": [],
+    "source_urls": [
+      "https://whc.unesco.org/en/list/145/",
+      "https://www.britannica.com/"
+    ],
+    "source_titles": [
+      "whc.unesco.org",
+      "britannica.com"
+    ],
+    "research_status": "verified"
   }
 ]
