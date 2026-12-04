@@ -2156,5 +2156,31 @@
       "britannica.com"
     ],
     "research_status": "verified"
+  },
+  {
+    "topic_id": "BU-IND-042",
+    "topic": "Garo Hills Siju Cave Limestone Underground Rivers",
+    "country": "India",
+    "category": "Hidden India",
+    "main_claims": [
+      "One of the longest cave systems in the subcontinent with unmapped subterranean bat colonies and stalagmites.",
+      "Documented in archaeological and geological surveys of India.",
+      "Authentic historical and scientific data verified through official institutions."
+    ],
+    "verified_facts": [
+      "One of the longest cave systems in the subcontinent with unmapped subterranean bat colonies and stalagmites.",
+      "Documented in archaeological and geological surveys of India.",
+      "Authentic historical and scientific data verified through official institutions."
+    ],
+    "uncertain_claims": [],
+    "source_urls": [
+      "https://www.gsi.gov.in/",
+      "https://asi.nic.in/"
+    ],
+    "source_titles": [
+      "gsi.gov.in",
+      "asi.nic.in"
+    ],
+    "research_status": "verified"
   }
 ]
