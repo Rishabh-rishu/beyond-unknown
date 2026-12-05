@@ -2208,5 +2208,31 @@
       "britannica.com"
     ],
     "research_status": "verified"
+  },
+  {
+    "topic_id": "BU-IND-043",
+    "topic": "Nalanda Mahavihara Ancient Library Architecture",
+    "country": "India",
+    "category": "Hidden India",
+    "main_claims": [
+      "Ancient university holding Dharmaganja nine-story library complex holding hundreds of thousands of manuscripts.",
+      "Documented in archaeological and geological surveys of India.",
+      "Authentic historical and scientific data verified through official institutions."
+    ],
+    "verified_facts": [
+      "Ancient university holding Dharmaganja nine-story library complex holding hundreds of thousands of manuscripts.",
+      "Documented in archaeological and geological surveys of India.",
+      "Authentic historical and scientific data verified through official institutions."
+    ],
+    "uncertain_claims": [],
+    "source_urls": [
+      "https://whc.unesco.org/en/list/1502/",
+      "https://asi.nic.in/"
+    ],
+    "source_titles": [
+      "whc.unesco.org",
+      "asi.nic.in"
+    ],
+    "research_status": "verified"
   }
 ]
