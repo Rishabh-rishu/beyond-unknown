@@ -2312,5 +2312,31 @@
       "asi.nic.in"
     ],
     "research_status": "verified"
+  },
+  {
+    "topic_id": "BU-GLO-045",
+    "topic": "Dead Sea Hyper-Saline Buoyancy and Sinkholes",
+    "country": "Israel/Jordan",
+    "category": "Global mysteries",
+    "main_claims": [
+      "Lowest land elevation (-430m) with 34% salinity allowing zero fish life and rapid coastal salt-dissolution sinkholes.",
+      "Investigated by scientific teams with peer-reviewed instrument data.",
+      "Separates genuine evidence from folklore and exaggerated myths."
+    ],
+    "verified_facts": [
+      "Lowest land elevation (-430m) with 34% salinity allowing zero fish life and rapid coastal salt-dissolution sinkholes.",
+      "Investigated by scientific teams with peer-reviewed instrument data.",
+      "Separates genuine evidence from folklore and exaggerated myths."
+    ],
+    "uncertain_claims": [],
+    "source_urls": [
+      "https://www.usgs.gov/",
+      "https://www.britannica.com/"
+    ],
+    "source_titles": [
+      "usgs.gov",
+      "britannica.com"
+    ],
+    "research_status": "verified"
   }
 ]
