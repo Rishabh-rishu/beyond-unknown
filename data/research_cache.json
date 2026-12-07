@@ -2338,5 +2338,31 @@
       "britannica.com"
     ],
     "research_status": "verified"
+  },
+  {
+    "topic_id": "BU-ANC-001",
+    "topic": "Damascus Steel Carbon Nanotube Microscopy",
+    "country": "Syria",
+    "category": "Ancient history and technology",
+    "main_claims": [
+      "Wootz crucible steel blades forged with high-carbon cementite bands exhibiting carbon nanotube structures.",
+      "Demonstrates ancient mechanical, metallurgical, and civil engineering prowess.",
+      "Supported by physical museum artifacts and archaeological dating."
+    ],
+    "verified_facts": [
+      "Wootz crucible steel blades forged with high-carbon cementite bands exhibiting carbon nanotube structures.",
+      "Demonstrates ancient mechanical, metallurgical, and civil engineering prowess.",
+      "Supported by physical museum artifacts and archaeological dating."
+    ],
+    "uncertain_claims": [],
+    "source_urls": [
+      "https://www.nature.com/articles/444286a",
+      "https://www.britishmuseum.org/"
+    ],
+    "source_titles": [
+      "nature.com",
+      "britishmuseum.org"
+    ],
+    "research_status": "verified"
   }
 ]
