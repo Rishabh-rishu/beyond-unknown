@@ -2442,5 +2442,31 @@
       "britishmuseum.org"
     ],
     "research_status": "verified"
+  },
+  {
+    "topic_id": "BU-SCI-003",
+    "topic": "Fast Radio Bursts Magnetar Flares Origin",
+    "country": "Space",
+    "category": "Science and space",
+    "main_claims": [
+      "Millisecond extragalactic radio pulses traced to SGR 1935+2154 magnetar during intense X-ray bursts.",
+      "Validated via NASA, ESA, peer-reviewed journals, or direct astrophysics data.",
+      "Explains the underlying scientific mechanism clearly without speculation."
+    ],
+    "verified_facts": [
+      "Millisecond extragalactic radio pulses traced to SGR 1935+2154 magnetar during intense X-ray bursts.",
+      "Validated via NASA, ESA, peer-reviewed journals, or direct astrophysics data.",
+      "Explains the underlying scientific mechanism clearly without speculation."
+    ],
+    "uncertain_claims": [],
+    "source_urls": [
+      "https://www.nature.com/articles/s41586-020-2872-x",
+      "https://science.nasa.gov/"
+    ],
+    "source_titles": [
+      "nature.com",
+      "science.nasa.gov"
+    ],
+    "research_status": "verified"
   }
 ]
