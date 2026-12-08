@@ -2364,5 +2364,57 @@
       "britishmuseum.org"
     ],
     "research_status": "verified"
+  },
+  {
+    "topic_id": "BU-SCI-001",
+    "topic": "James Webb Telescope Trappist-1 Atmosphere Probe",
+    "country": "Space",
+    "category": "Science and space",
+    "main_claims": [
+      "Infrared spectrograph probing secondary atmospheres around earth-sized rocky exoplanets 40 light-years away.",
+      "Validated via NASA, ESA, peer-reviewed journals, or direct astrophysics data.",
+      "Explains the underlying scientific mechanism clearly without speculation."
+    ],
+    "verified_facts": [],
+    "uncertain_claims": [
+      "Infrared spectrograph probing secondary atmospheres around earth-sized rocky exoplanets 40 light-years away.",
+      "Validated via NASA, ESA, peer-reviewed journals, or direct astrophysics data.",
+      "Explains the underlying scientific mechanism clearly without speculation."
+    ],
+    "source_urls": [
+      "https://science.nasa.gov/mission/webb/",
+      "https://science.nasa.gov/"
+    ],
+    "source_titles": [
+      "science.nasa.gov",
+      "science.nasa.gov"
+    ],
+    "research_status": "rejected"
+  },
+  {
+    "topic_id": "BU-SCI-002",
+    "topic": "Oumuamua Interstellar Interloper Outgassing",
+    "country": "Space",
+    "category": "Science and space",
+    "main_claims": [
+      "First confirmed interstellar visitor displaying non-gravitational acceleration likely caused by hydrogen molecular outgassing.",
+      "Validated via NASA, ESA, peer-reviewed journals, or direct astrophysics data.",
+      "Explains the underlying scientific mechanism clearly without speculation."
+    ],
+    "verified_facts": [
+      "First confirmed interstellar visitor displaying non-gravitational acceleration likely caused by hydrogen molecular outgassing.",
+      "Validated via NASA, ESA, peer-reviewed journals, or direct astrophysics data.",
+      "Explains the underlying scientific mechanism clearly without speculation."
+    ],
+    "uncertain_claims": [],
+    "source_urls": [
+      "https://www.nature.com/articles/s41586-022-05687-w",
+      "https://science.nasa.gov/"
+    ],
+    "source_titles": [
+      "nature.com",
+      "science.nasa.gov"
+    ],
+    "research_status": "verified"
   }
 ]
