@@ -2468,5 +2468,31 @@
       "science.nasa.gov"
     ],
     "research_status": "verified"
+  },
+  {
+    "topic_id": "BU-ANC-003",
+    "topic": "Baghdad Battery Galvanic Electric Cell Debunked",
+    "country": "Iraq",
+    "category": "Ancient history and technology",
+    "main_claims": [
+      "Clay jar with copper cylinder and iron rod used to hold sacred scrolls rather than generate functional electric current.",
+      "Demonstrates ancient mechanical, metallurgical, and civil engineering prowess.",
+      "Supported by physical museum artifacts and archaeological dating."
+    ],
+    "verified_facts": [
+      "Clay jar with copper cylinder and iron rod used to hold sacred scrolls rather than generate functional electric current.",
+      "Demonstrates ancient mechanical, metallurgical, and civil engineering prowess.",
+      "Supported by physical museum artifacts and archaeological dating."
+    ],
+    "uncertain_claims": [],
+    "source_urls": [
+      "https://www.britannica.com/technology/Baghdad-Battery",
+      "https://www.britishmuseum.org/"
+    ],
+    "source_titles": [
+      "britannica.com",
+      "britishmuseum.org"
+    ],
+    "research_status": "verified"
   }
 ]
