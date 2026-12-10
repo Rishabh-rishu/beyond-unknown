@@ -2494,5 +2494,83 @@
       "britishmuseum.org"
     ],
     "research_status": "verified"
+  },
+  {
+    "topic_id": "BU-SCI-004",
+    "topic": "Voyager 1 Golden Record Interstellar Plasma Wave",
+    "country": "Space",
+    "category": "Science and space",
+    "main_claims": [
+      "Farthest human probe measuring true interstellar plasma density past the heliopause at 24 billion kilometers.",
+      "Validated via NASA, ESA, peer-reviewed journals, or direct astrophysics data.",
+      "Explains the underlying scientific mechanism clearly without speculation."
+    ],
+    "verified_facts": [],
+    "uncertain_claims": [
+      "Farthest human probe measuring true interstellar plasma density past the heliopause at 24 billion kilometers.",
+      "Validated via NASA, ESA, peer-reviewed journals, or direct astrophysics data.",
+      "Explains the underlying scientific mechanism clearly without speculation."
+    ],
+    "source_urls": [
+      "https://science.nasa.gov/mission/voyager/",
+      "https://science.nasa.gov/"
+    ],
+    "source_titles": [
+      "science.nasa.gov",
+      "science.nasa.gov"
+    ],
+    "research_status": "rejected"
+  },
+  {
+    "topic_id": "BU-SCI-005",
+    "topic": "Europa Subsurface Ocean Plumes and Salts",
+    "country": "Space",
+    "category": "Science and space",
+    "main_claims": [
+      "Jovian moon harboring 100-kilometer deep liquid ocean beneath 20km ice crust with detected chloride salt deposits.",
+      "Validated via NASA, ESA, peer-reviewed journals, or direct astrophysics data.",
+      "Explains the underlying scientific mechanism clearly without speculation."
+    ],
+    "verified_facts": [],
+    "uncertain_claims": [
+      "Jovian moon harboring 100-kilometer deep liquid ocean beneath 20km ice crust with detected chloride salt deposits.",
+      "Validated via NASA, ESA, peer-reviewed journals, or direct astrophysics data.",
+      "Explains the underlying scientific mechanism clearly without speculation."
+    ],
+    "source_urls": [
+      "https://science.nasa.gov/mission/europa-clipper/",
+      "https://science.nasa.gov/"
+    ],
+    "source_titles": [
+      "science.nasa.gov",
+      "science.nasa.gov"
+    ],
+    "research_status": "rejected"
+  },
+  {
+    "topic_id": "BU-SCI-006",
+    "topic": "Black Hole Event Horizon Telescope Sagittarius A*",
+    "country": "Space",
+    "category": "Science and space",
+    "main_claims": [
+      "Global radio interferometer array capturing the photon shadow of the supermassive black hole at the galactic center.",
+      "Validated via NASA, ESA, peer-reviewed journals, or direct astrophysics data.",
+      "Explains the underlying scientific mechanism clearly without speculation."
+    ],
+    "verified_facts": [
+      "Global radio interferometer array capturing the photon shadow of the supermassive black hole at the galactic center.",
+      "Validated via NASA, ESA, peer-reviewed journals, or direct astrophysics data.",
+      "Explains the underlying scientific mechanism clearly without speculation."
+    ],
+    "uncertain_claims": [],
+    "source_urls": [
+      "https://eventhorizontelescope.org/",
+      "https://science.nasa.gov/"
+    ],
+    "source_titles": [
+      "eventhorizontelescope.org",
+      "science.nasa.gov"
+    ],
+    "research_status": "verified"
   }
 ]

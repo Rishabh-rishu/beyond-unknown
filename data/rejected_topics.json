@@ -118,5 +118,13 @@
   {
     "topic_id": "BU-SCI-001",
     "reason": "Failed factual verification"
+  },
+  {
+    "topic_id": "BU-SCI-004",
+    "reason": "Failed factual verification"
+  },
+  {
+    "topic_id": "BU-SCI-005",
+    "reason": "Failed factual verification"
   }
 ]
