@@ -2572,5 +2572,31 @@
       "science.nasa.gov"
     ],
     "research_status": "verified"
+  },
+  {
+    "topic_id": "BU-ANC-004",
+    "topic": "Zhang Heng Seismoscope Dragon and Toad Mechanism",
+    "country": "China",
+    "category": "Ancient history and technology",
+    "main_claims": [
+      "132 CE bronze vessel using an internal inverted pendulum to drop a ball towards the compass direction of an earthquake.",
+      "Demonstrates ancient mechanical, metallurgical, and civil engineering prowess.",
+      "Supported by physical museum artifacts and archaeological dating."
+    ],
+    "verified_facts": [
+      "132 CE bronze vessel using an internal inverted pendulum to drop a ball towards the compass direction of an earthquake.",
+      "Demonstrates ancient mechanical, metallurgical, and civil engineering prowess.",
+      "Supported by physical museum artifacts and archaeological dating."
+    ],
+    "uncertain_claims": [],
+    "source_urls": [
+      "https://www.britannica.com/technology/seismograph#ref212883",
+      "https://www.britishmuseum.org/"
+    ],
+    "source_titles": [
+      "britannica.com",
+      "britishmuseum.org"
+    ],
+    "research_status": "verified"
   }
 ]
