@@ -2598,5 +2598,83 @@
       "britishmuseum.org"
     ],
     "research_status": "verified"
+  },
+  {
+    "topic_id": "BU-SCI-007",
+    "topic": "Mars Perseverance Jezero Crater Organic Molecules",
+    "country": "Space",
+    "category": "Science and space",
+    "main_claims": [
+      "Rover SHERLOC instrument detecting aromatic carbon molecules in delta sediments of ancient Martian lake.",
+      "Validated via NASA, ESA, peer-reviewed journals, or direct astrophysics data.",
+      "Explains the underlying scientific mechanism clearly without speculation."
+    ],
+    "verified_facts": [],
+    "uncertain_claims": [
+      "Rover SHERLOC instrument detecting aromatic carbon molecules in delta sediments of ancient Martian lake.",
+      "Validated via NASA, ESA, peer-reviewed journals, or direct astrophysics data.",
+      "Explains the underlying scientific mechanism clearly without speculation."
+    ],
+    "source_urls": [
+      "https://science.nasa.gov/mission/mars-2020-perseverance/",
+      "https://science.nasa.gov/"
+    ],
+    "source_titles": [
+      "science.nasa.gov",
+      "science.nasa.gov"
+    ],
+    "research_status": "rejected"
+  },
+  {
+    "topic_id": "BU-SCI-008",
+    "topic": "Solar Parker Probe Corona Touching Flight",
+    "country": "Space",
+    "category": "Science and space",
+    "main_claims": [
+      "Fastest human spacecraft flying through magnetic switchbacks inside the Sun's corona at 690,000 km/h.",
+      "Validated via NASA, ESA, peer-reviewed journals, or direct astrophysics data.",
+      "Explains the underlying scientific mechanism clearly without speculation."
+    ],
+    "verified_facts": [],
+    "uncertain_claims": [
+      "Fastest human spacecraft flying through magnetic switchbacks inside the Sun's corona at 690,000 km/h.",
+      "Validated via NASA, ESA, peer-reviewed journals, or direct astrophysics data.",
+      "Explains the underlying scientific mechanism clearly without speculation."
+    ],
+    "source_urls": [
+      "https://science.nasa.gov/mission/parker-solar-probe/",
+      "https://science.nasa.gov/"
+    ],
+    "source_titles": [
+      "science.nasa.gov",
+      "science.nasa.gov"
+    ],
+    "research_status": "rejected"
+  },
+  {
+    "topic_id": "BU-SCI-009",
+    "topic": "Neutron Star Kilonova Gold and Platinum Nucleosynthesis",
+    "country": "Space",
+    "category": "Science and space",
+    "main_claims": [
+      "LIGO gravitational wave GW170817 confirmed colliding neutron stars forge heavy r-process elements like gold.",
+      "Validated via NASA, ESA, peer-reviewed journals, or direct astrophysics data.",
+      "Explains the underlying scientific mechanism clearly without speculation."
+    ],
+    "verified_facts": [
+      "LIGO gravitational wave GW170817 confirmed colliding neutron stars forge heavy r-process elements like gold.",
+      "Validated via NASA, ESA, peer-reviewed journals, or direct astrophysics data.",
+      "Explains the underlying scientific mechanism clearly without speculation."
+    ],
+    "uncertain_claims": [],
+    "source_urls": [
+      "https://www.nature.com/articles/nature24471",
+      "https://science.nasa.gov/"
+    ],
+    "source_titles": [
+      "nature.com",
+      "science.nasa.gov"
+    ],
+    "research_status": "verified"
   }
 ]
