@@ -2780,5 +2780,31 @@
       "science.nasa.gov"
     ],
     "research_status": "verified"
+  },
+  {
+    "topic_id": "BU-ANC-006",
+    "topic": "Archimedes Heat Ray Solar Mirror Burning Fleet",
+    "country": "Greece",
+    "category": "Ancient history and technology",
+    "main_claims": [
+      "Hexagonal bronze polished mirrors focusing Mediterranean sunlight onto Roman wooden ships at Syracuse.",
+      "Demonstrates ancient mechanical, metallurgical, and civil engineering prowess.",
+      "Supported by physical museum artifacts and archaeological dating."
+    ],
+    "verified_facts": [
+      "Hexagonal bronze polished mirrors focusing Mediterranean sunlight onto Roman wooden ships at Syracuse.",
+      "Demonstrates ancient mechanical, metallurgical, and civil engineering prowess.",
+      "Supported by physical museum artifacts and archaeological dating."
+    ],
+    "uncertain_claims": [],
+    "source_urls": [
+      "https://www.britannica.com/biography/Archimedes",
+      "https://www.britishmuseum.org/"
+    ],
+    "source_titles": [
+      "britannica.com",
+      "britishmuseum.org"
+    ],
+    "research_status": "verified"
   }
 ]
