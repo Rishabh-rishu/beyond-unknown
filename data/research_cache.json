@@ -2832,5 +2832,31 @@
       "science.nasa.gov"
     ],
     "research_status": "verified"
+  },
+  {
+    "topic_id": "BU-ANC-007",
+    "topic": "Hero of Alexandria Aeolipile First Steam Engine",
+    "country": "Egypt",
+    "category": "Ancient history and technology",
+    "main_claims": [
+      "1st-century CE steam-powered reaction turbine demonstrating basic thermodynamic expansion principles.",
+      "Demonstrates ancient mechanical, metallurgical, and civil engineering prowess.",
+      "Supported by physical museum artifacts and archaeological dating."
+    ],
+    "verified_facts": [
+      "1st-century CE steam-powered reaction turbine demonstrating basic thermodynamic expansion principles.",
+      "Demonstrates ancient mechanical, metallurgical, and civil engineering prowess.",
+      "Supported by physical museum artifacts and archaeological dating."
+    ],
+    "uncertain_claims": [],
+    "source_urls": [
+      "https://www.britannica.com/biography/Hero-of-Alexandria",
+      "https://www.britishmuseum.org/"
+    ],
+    "source_titles": [
+      "britannica.com",
+      "britishmuseum.org"
+    ],
+    "research_status": "verified"
   }
 ]
