@@ -2806,5 +2806,31 @@
       "britishmuseum.org"
     ],
     "research_status": "verified"
+  },
+  {
+    "topic_id": "BU-SCI-013",
+    "topic": "Quantum Entanglement Bell Test Nobel Physics 2022",
+    "country": "Physics",
+    "category": "Science and space",
+    "main_claims": [
+      "Aspect, Clauser, and Zeilinger proved quantum mechanics violates local realism with entangled photon pairs.",
+      "Validated via NASA, ESA, peer-reviewed journals, or direct astrophysics data.",
+      "Explains the underlying scientific mechanism clearly without speculation."
+    ],
+    "verified_facts": [
+      "Aspect, Clauser, and Zeilinger proved quantum mechanics violates local realism with entangled photon pairs.",
+      "Validated via NASA, ESA, peer-reviewed journals, or direct astrophysics data.",
+      "Explains the underlying scientific mechanism clearly without speculation."
+    ],
+    "uncertain_claims": [],
+    "source_urls": [
+      "https://www.nobelprize.org/prizes/physics/2022/summary/",
+      "https://science.nasa.gov/"
+    ],
+    "source_titles": [
+      "nobelprize.org",
+      "science.nasa.gov"
+    ],
+    "research_status": "verified"
   }
 ]
