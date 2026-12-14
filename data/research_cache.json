@@ -2858,5 +2858,31 @@
       "britishmuseum.org"
     ],
     "research_status": "verified"
+  },
+  {
+    "topic_id": "BU-SCI-014",
+    "topic": "Laser Fusion Net Energy Gain NIF Breakthrough",
+    "country": "Physics",
+    "category": "Science and space",
+    "main_claims": [
+      "National Ignition Facility achieved target ignition generating 3.15 MJ fusion output from 2.05 MJ laser input.",
+      "Validated via NASA, ESA, peer-reviewed journals, or direct astrophysics data.",
+      "Explains the underlying scientific mechanism clearly without speculation."
+    ],
+    "verified_facts": [
+      "National Ignition Facility achieved target ignition generating 3.15 MJ fusion output from 2.05 MJ laser input.",
+      "Validated via NASA, ESA, peer-reviewed journals, or direct astrophysics data.",
+      "Explains the underlying scientific mechanism clearly without speculation."
+    ],
+    "uncertain_claims": [],
+    "source_urls": [
+      "https://www.nature.com/articles/d41586-022-04440-7",
+      "https://science.nasa.gov/"
+    ],
+    "source_titles": [
+      "nature.com",
+      "science.nasa.gov"
+    ],
+    "research_status": "verified"
   }
 ]
