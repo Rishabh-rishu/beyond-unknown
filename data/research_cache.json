@@ -2936,5 +2936,31 @@
       "science.nasa.gov"
     ],
     "research_status": "verified"
+  },
+  {
+    "topic_id": "BU-ANC-009",
+    "topic": "Pharos of Alexandria Mirror Lighthouse Engineering",
+    "country": "Egypt",
+    "category": "Ancient history and technology",
+    "main_claims": [
+      "100-meter limestone tower on Pharos island using giant reflective curved mirrors visible 50 kilometers out to sea.",
+      "Demonstrates ancient mechanical, metallurgical, and civil engineering prowess.",
+      "Supported by physical museum artifacts and archaeological dating."
+    ],
+    "verified_facts": [
+      "100-meter limestone tower on Pharos island using giant reflective curved mirrors visible 50 kilometers out to sea.",
+      "Demonstrates ancient mechanical, metallurgical, and civil engineering prowess.",
+      "Supported by physical museum artifacts and archaeological dating."
+    ],
+    "uncertain_claims": [],
+    "source_urls": [
+      "https://www.britannica.com/topic/Lighthouse-of-Alexandria",
+      "https://www.britishmuseum.org/"
+    ],
+    "source_titles": [
+      "britannica.com",
+      "britishmuseum.org"
+    ],
+    "research_status": "verified"
   }
 ]
