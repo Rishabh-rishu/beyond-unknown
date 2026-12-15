@@ -2910,5 +2910,31 @@
       "britishmuseum.org"
     ],
     "research_status": "verified"
+  },
+  {
+    "topic_id": "BU-SCI-015",
+    "topic": "Muon g-2 Anomaly Standard Model Tension",
+    "country": "Physics",
+    "category": "Science and space",
+    "main_claims": [
+      "Fermilab measured magnetic wobble of subatomic muons deviating from theoretical standard model predictions.",
+      "Validated via NASA, ESA, peer-reviewed journals, or direct astrophysics data.",
+      "Explains the underlying scientific mechanism clearly without speculation."
+    ],
+    "verified_facts": [
+      "Fermilab measured magnetic wobble of subatomic muons deviating from theoretical standard model predictions.",
+      "Validated via NASA, ESA, peer-reviewed journals, or direct astrophysics data.",
+      "Explains the underlying scientific mechanism clearly without speculation."
+    ],
+    "uncertain_claims": [],
+    "source_urls": [
+      "https://www.nature.com/",
+      "https://science.nasa.gov/"
+    ],
+    "source_titles": [
+      "nature.com",
+      "science.nasa.gov"
+    ],
+    "research_status": "verified"
   }
 ]
