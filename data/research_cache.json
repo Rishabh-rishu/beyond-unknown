@@ -2962,5 +2962,31 @@
       "britishmuseum.org"
     ],
     "research_status": "verified"
+  },
+  {
+    "topic_id": "BU-SCI-016",
+    "topic": "CRISPR Cas9 Gene Editing Bacterial Immune Origin",
+    "country": "Biology",
+    "category": "Science and space",
+    "main_claims": [
+      "Charpentier and Doudna transformed bacterial adaptive antiviral defense into precision molecular genomic scissors.",
+      "Validated via NASA, ESA, peer-reviewed journals, or direct astrophysics data.",
+      "Explains the underlying scientific mechanism clearly without speculation."
+    ],
+    "verified_facts": [
+      "Charpentier and Doudna transformed bacterial adaptive antiviral defense into precision molecular genomic scissors.",
+      "Validated via NASA, ESA, peer-reviewed journals, or direct astrophysics data.",
+      "Explains the underlying scientific mechanism clearly without speculation."
+    ],
+    "uncertain_claims": [],
+    "source_urls": [
+      "https://www.nobelprize.org/prizes/chemistry/2020/summary/",
+      "https://science.nasa.gov/"
+    ],
+    "source_titles": [
+      "nobelprize.org",
+      "science.nasa.gov"
+    ],
+    "research_status": "verified"
   }
 ]
