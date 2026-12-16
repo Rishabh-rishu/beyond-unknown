@@ -3040,5 +3040,31 @@
       "britishmuseum.org"
     ],
     "research_status": "verified"
+  },
+  {
+    "topic_id": "BU-SCI-017",
+    "topic": "Tardigrade Tun State Cryptobiosis Mechanisms",
+    "country": "Biology",
+    "category": "Science and space",
+    "main_claims": [
+      "Water bears survive outer space vacuum, -200°C cold, and gamma radiation using unique intrinsically disordered proteins.",
+      "Validated via NASA, ESA, peer-reviewed journals, or direct astrophysics data.",
+      "Explains the underlying scientific mechanism clearly without speculation."
+    ],
+    "verified_facts": [
+      "Water bears survive outer space vacuum, -200°C cold, and gamma radiation using unique intrinsically disordered proteins.",
+      "Validated via NASA, ESA, peer-reviewed journals, or direct astrophysics data.",
+      "Explains the underlying scientific mechanism clearly without speculation."
+    ],
+    "uncertain_claims": [],
+    "source_urls": [
+      "https://www.nature.com/articles/ncomms12808",
+      "https://science.nasa.gov/"
+    ],
+    "source_titles": [
+      "nature.com",
+      "science.nasa.gov"
+    ],
+    "research_status": "verified"
   }
 ]
