@@ -2988,5 +2988,57 @@
       "science.nasa.gov"
     ],
     "research_status": "verified"
+  },
+  {
+    "topic_id": "BU-ANC-010",
+    "topic": "Lycurgus Cup Nanoparticle Dichroic Color Changing Glass",
+    "country": "Rome",
+    "category": "Ancient history and technology",
+    "main_claims": [
+      "4th-century Roman glass cage cup containing 70nm gold-silver nanoparticles that appears green in reflected light and red in transmitted light.",
+      "Demonstrates ancient mechanical, metallurgical, and civil engineering prowess.",
+      "Supported by physical museum artifacts and archaeological dating."
+    ],
+    "verified_facts": [],
+    "uncertain_claims": [
+      "4th-century Roman glass cage cup containing 70nm gold-silver nanoparticles that appears green in reflected light and red in transmitted light.",
+      "Demonstrates ancient mechanical, metallurgical, and civil engineering prowess.",
+      "Supported by physical museum artifacts and archaeological dating."
+    ],
+    "source_urls": [
+      "https://www.britishmuseum.org/collection/object/G_1958-1202-1",
+      "https://www.britishmuseum.org/"
+    ],
+    "source_titles": [
+      "britishmuseum.org",
+      "britishmuseum.org"
+    ],
+    "research_status": "rejected"
+  },
+  {
+    "topic_id": "BU-ANC-011",
+    "topic": "Viking Sunstone Iceland Spar Polarization Navigation",
+    "country": "Scandinavia",
+    "category": "Ancient history and technology",
+    "main_claims": [
+      "Calcite birefringent crystal splitting polarized skylight to pinpoint the sun's exact position through heavy arctic fog.",
+      "Demonstrates ancient mechanical, metallurgical, and civil engineering prowess.",
+      "Supported by physical museum artifacts and archaeological dating."
+    ],
+    "verified_facts": [
+      "Calcite birefringent crystal splitting polarized skylight to pinpoint the sun's exact position through heavy arctic fog.",
+      "Demonstrates ancient mechanical, metallurgical, and civil engineering prowess.",
+      "Supported by physical museum artifacts and archaeological dating."
+    ],
+    "uncertain_claims": [],
+    "source_urls": [
+      "https://www.nature.com/",
+      "https://www.britishmuseum.org/"
+    ],
+    "source_titles": [
+      "nature.com",
+      "britishmuseum.org"
+    ],
+    "research_status": "verified"
   }
 ]
