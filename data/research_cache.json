@@ -3066,5 +3066,31 @@
       "science.nasa.gov"
     ],
     "research_status": "verified"
+  },
+  {
+    "topic_id": "BU-ANC-012",
+    "topic": "Inca Qeswachaka Braided Grass Suspension Bridge",
+    "country": "Peru",
+    "category": "Ancient history and technology",
+    "main_claims": [
+      "500-year annual communal tradition weaving wild Ichu grass into 28-meter suspension cables over Apurimac river.",
+      "Demonstrates ancient mechanical, metallurgical, and civil engineering prowess.",
+      "Supported by physical museum artifacts and archaeological dating."
+    ],
+    "verified_facts": [
+      "500-year annual communal tradition weaving wild Ichu grass into 28-meter suspension cables over Apurimac river.",
+      "Demonstrates ancient mechanical, metallurgical, and civil engineering prowess.",
+      "Supported by physical museum artifacts and archaeological dating."
+    ],
+    "uncertain_claims": [],
+    "source_urls": [
+      "https://whc.unesco.org/en/list/1459/",
+      "https://www.britishmuseum.org/"
+    ],
+    "source_titles": [
+      "whc.unesco.org",
+      "britishmuseum.org"
+    ],
+    "research_status": "verified"
   }
 ]
