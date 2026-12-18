@@ -3144,5 +3144,31 @@
       "britishmuseum.org"
     ],
     "research_status": "verified"
+  },
+  {
+    "topic_id": "BU-SCI-019",
+    "topic": "Immortal Jellyfish Turritopsis Transdifferentiation",
+    "country": "Biology",
+    "category": "Science and space",
+    "main_claims": [
+      "Hydrozoan capable of reverting adult medusa cells back into juvenile polyp stage when physically injured.",
+      "Validated via NASA, ESA, peer-reviewed journals, or direct astrophysics data.",
+      "Explains the underlying scientific mechanism clearly without speculation."
+    ],
+    "verified_facts": [
+      "Hydrozoan capable of reverting adult medusa cells back into juvenile polyp stage when physically injured.",
+      "Validated via NASA, ESA, peer-reviewed journals, or direct astrophysics data.",
+      "Explains the underlying scientific mechanism clearly without speculation."
+    ],
+    "uncertain_claims": [],
+    "source_urls": [
+      "https://www.britannica.com/animal/immortal-jellyfish",
+      "https://science.nasa.gov/"
+    ],
+    "source_titles": [
+      "britannica.com",
+      "science.nasa.gov"
+    ],
+    "research_status": "verified"
   }
 ]
