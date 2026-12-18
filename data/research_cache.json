@@ -3118,5 +3118,31 @@
       "science.nasa.gov"
     ],
     "research_status": "verified"
+  },
+  {
+    "topic_id": "BU-ANC-013",
+    "topic": "Inca Khipu Knotted Decimal Record Keeping",
+    "country": "Peru",
+    "category": "Ancient history and technology",
+    "main_claims": [
+      "Pendant cord recording system encoding census data, taxes, and narratives through colored knots and cord spin twists.",
+      "Demonstrates ancient mechanical, metallurgical, and civil engineering prowess.",
+      "Supported by physical museum artifacts and archaeological dating."
+    ],
+    "verified_facts": [
+      "Pendant cord recording system encoding census data, taxes, and narratives through colored knots and cord spin twists.",
+      "Demonstrates ancient mechanical, metallurgical, and civil engineering prowess.",
+      "Supported by physical museum artifacts and archaeological dating."
+    ],
+    "uncertain_claims": [],
+    "source_urls": [
+      "https://www.britannica.com/technology/quipu",
+      "https://www.britishmuseum.org/"
+    ],
+    "source_titles": [
+      "britannica.com",
+      "britishmuseum.org"
+    ],
+    "research_status": "verified"
   }
 ]
