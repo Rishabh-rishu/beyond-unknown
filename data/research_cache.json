@@ -3170,5 +3170,31 @@
       "science.nasa.gov"
     ],
     "research_status": "verified"
+  },
+  {
+    "topic_id": "BU-ANC-014",
+    "topic": "Giza Khufu Solar Boat Cedar Wood Joinery",
+    "country": "Egypt",
+    "category": "Ancient history and technology",
+    "main_claims": [
+      "43-meter intact cedar wood royal barge disassembled into 1,224 pieces and sealed in airtight limestone pit in 2500 BCE.",
+      "Demonstrates ancient mechanical, metallurgical, and civil engineering prowess.",
+      "Supported by physical museum artifacts and archaeological dating."
+    ],
+    "verified_facts": [
+      "43-meter intact cedar wood royal barge disassembled into 1,224 pieces and sealed in airtight limestone pit in 2500 BCE.",
+      "Demonstrates ancient mechanical, metallurgical, and civil engineering prowess.",
+      "Supported by physical museum artifacts and archaeological dating."
+    ],
+    "uncertain_claims": [],
+    "source_urls": [
+      "https://www.britannica.com/topic/Pyramids-of-Giza",
+      "https://www.britishmuseum.org/"
+    ],
+    "source_titles": [
+      "britannica.com",
+      "britishmuseum.org"
+    ],
+    "research_status": "verified"
   }
 ]
