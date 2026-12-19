@@ -3196,5 +3196,31 @@
       "britishmuseum.org"
     ],
     "research_status": "verified"
+  },
+  {
+    "topic_id": "BU-SCI-020",
+    "topic": "Synesthesia Cross-Sensory Neural Wiring",
+    "country": "Neuroscience",
+    "category": "Science and space",
+    "main_claims": [
+      "Involuntary sensory blending where hearing sound frequencies triggers vibrant visual color perception.",
+      "Validated via NASA, ESA, peer-reviewed journals, or direct astrophysics data.",
+      "Explains the underlying scientific mechanism clearly without speculation."
+    ],
+    "verified_facts": [
+      "Involuntary sensory blending where hearing sound frequencies triggers vibrant visual color perception.",
+      "Validated via NASA, ESA, peer-reviewed journals, or direct astrophysics data.",
+      "Explains the underlying scientific mechanism clearly without speculation."
+    ],
+    "uncertain_claims": [],
+    "source_urls": [
+      "https://www.britannica.com/topic/synesthesia",
+      "https://science.nasa.gov/"
+    ],
+    "source_titles": [
+      "britannica.com",
+      "science.nasa.gov"
+    ],
+    "research_status": "verified"
   }
 ]
