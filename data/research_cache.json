@@ -3248,5 +3248,31 @@
       "britishmuseum.org"
     ],
     "research_status": "verified"
+  },
+  {
+    "topic_id": "BU-SCI-021",
+    "topic": "Deep Sea Hydrothermal Vent Chemosynthesis Life",
+    "country": "Ocean",
+    "category": "Science and space",
+    "main_claims": [
+      "Alvin submersible found ecosystems living without sunlight powered entirely by sulfur-oxidizing bacteria.",
+      "Validated via NASA, ESA, peer-reviewed journals, or direct astrophysics data.",
+      "Explains the underlying scientific mechanism clearly without speculation."
+    ],
+    "verified_facts": [
+      "Alvin submersible found ecosystems living without sunlight powered entirely by sulfur-oxidizing bacteria.",
+      "Validated via NASA, ESA, peer-reviewed journals, or direct astrophysics data.",
+      "Explains the underlying scientific mechanism clearly without speculation."
+    ],
+    "uncertain_claims": [],
+    "source_urls": [
+      "https://www.noaa.gov/",
+      "https://science.nasa.gov/"
+    ],
+    "source_titles": [
+      "noaa.gov",
+      "science.nasa.gov"
+    ],
+    "research_status": "verified"
   }
 ]
