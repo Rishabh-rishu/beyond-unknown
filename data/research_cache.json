@@ -3222,5 +3222,31 @@
       "science.nasa.gov"
     ],
     "research_status": "verified"
+  },
+  {
+    "topic_id": "BU-ANC-015",
+    "topic": "Persepolis Gate of All Nations Stone Polishing",
+    "country": "Iran",
+    "category": "Ancient history and technology",
+    "main_claims": [
+      "Achaemenid palace complex featuring monumental bas-reliefs carved from local dark grey limestone polished like marble.",
+      "Demonstrates ancient mechanical, metallurgical, and civil engineering prowess.",
+      "Supported by physical museum artifacts and archaeological dating."
+    ],
+    "verified_facts": [
+      "Achaemenid palace complex featuring monumental bas-reliefs carved from local dark grey limestone polished like marble.",
+      "Demonstrates ancient mechanical, metallurgical, and civil engineering prowess.",
+      "Supported by physical museum artifacts and archaeological dating."
+    ],
+    "uncertain_claims": [],
+    "source_urls": [
+      "https://whc.unesco.org/en/list/114/",
+      "https://www.britishmuseum.org/"
+    ],
+    "source_titles": [
+      "whc.unesco.org",
+      "britishmuseum.org"
+    ],
+    "research_status": "verified"
   }
 ]
