@@ -3274,5 +3274,31 @@
       "science.nasa.gov"
     ],
     "research_status": "verified"
+  },
+  {
+    "topic_id": "BU-ANC-016",
+    "topic": "Petra Siq Water Channels and Terracotta Pipes",
+    "country": "Jordan",
+    "category": "Ancient history and technology",
+    "main_claims": [
+      "Nabataean desert city carving flash-flood diversion dams and sealed gravity-fed clay pipes into sandstone canyons.",
+      "Demonstrates ancient mechanical, metallurgical, and civil engineering prowess.",
+      "Supported by physical museum artifacts and archaeological dating."
+    ],
+    "verified_facts": [
+      "Nabataean desert city carving flash-flood diversion dams and sealed gravity-fed clay pipes into sandstone canyons.",
+      "Demonstrates ancient mechanical, metallurgical, and civil engineering prowess.",
+      "Supported by physical museum artifacts and archaeological dating."
+    ],
+    "uncertain_claims": [],
+    "source_urls": [
+      "https://whc.unesco.org/en/list/326/",
+      "https://www.britishmuseum.org/"
+    ],
+    "source_titles": [
+      "whc.unesco.org",
+      "britishmuseum.org"
+    ],
+    "research_status": "verified"
   }
 ]
