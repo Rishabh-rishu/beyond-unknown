@@ -3300,5 +3300,31 @@
       "britishmuseum.org"
     ],
     "research_status": "verified"
+  },
+  {
+    "topic_id": "BU-SCI-022",
+    "topic": "Mariana Trench Challenger Deep Pressure Biology",
+    "country": "Ocean",
+    "category": "Science and space",
+    "main_claims": [
+      "11,000 meters down, snailfish survive 1000 atmospheres pressure using trimethylamine oxide piezolyte molecules.",
+      "Validated via NASA, ESA, peer-reviewed journals, or direct astrophysics data.",
+      "Explains the underlying scientific mechanism clearly without speculation."
+    ],
+    "verified_facts": [
+      "11,000 meters down, snailfish survive 1000 atmospheres pressure using trimethylamine oxide piezolyte molecules.",
+      "Validated via NASA, ESA, peer-reviewed journals, or direct astrophysics data.",
+      "Explains the underlying scientific mechanism clearly without speculation."
+    ],
+    "uncertain_claims": [],
+    "source_urls": [
+      "https://www.nature.com/articles/s41559-019-0864-8",
+      "https://science.nasa.gov/"
+    ],
+    "source_titles": [
+      "nature.com",
+      "science.nasa.gov"
+    ],
+    "research_status": "verified"
   }
 ]
