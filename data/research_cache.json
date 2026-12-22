@@ -3352,5 +3352,31 @@
       "britishmuseum.org"
     ],
     "research_status": "verified"
+  },
+  {
+    "topic_id": "BU-SCI-023",
+    "topic": "Earth Core Wobble 60-Year Oscillations",
+    "country": "Geophysics",
+    "category": "Science and space",
+    "main_claims": [
+      "Seismic wave analysis of repeating earthquakes indicates Earth's solid inner core periodically changes rotation speed.",
+      "Validated via NASA, ESA, peer-reviewed journals, or direct astrophysics data.",
+      "Explains the underlying scientific mechanism clearly without speculation."
+    ],
+    "verified_facts": [
+      "Seismic wave analysis of repeating earthquakes indicates Earth's solid inner core periodically changes rotation speed.",
+      "Validated via NASA, ESA, peer-reviewed journals, or direct astrophysics data.",
+      "Explains the underlying scientific mechanism clearly without speculation."
+    ],
+    "uncertain_claims": [],
+    "source_urls": [
+      "https://www.nature.com/articles/s41561-022-01112-z",
+      "https://science.nasa.gov/"
+    ],
+    "source_titles": [
+      "nature.com",
+      "science.nasa.gov"
+    ],
+    "research_status": "verified"
   }
 ]
