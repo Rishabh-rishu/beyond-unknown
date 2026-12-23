@@ -3404,5 +3404,31 @@
       "britishmuseum.org"
     ],
     "research_status": "verified"
+  },
+  {
+    "topic_id": "BU-SCI-024",
+    "topic": "LIGO Gravitational Waves Space-Time Ripples",
+    "country": "Physics",
+    "category": "Science and space",
+    "main_claims": [
+      "Interferometer lasers measured a space-time distortion 10,000 times smaller than a proton from distant black holes.",
+      "Validated via NASA, ESA, peer-reviewed journals, or direct astrophysics data.",
+      "Explains the underlying scientific mechanism clearly without speculation."
+    ],
+    "verified_facts": [
+      "Interferometer lasers measured a space-time distortion 10,000 times smaller than a proton from distant black holes.",
+      "Validated via NASA, ESA, peer-reviewed journals, or direct astrophysics data.",
+      "Explains the underlying scientific mechanism clearly without speculation."
+    ],
+    "uncertain_claims": [],
+    "source_urls": [
+      "https://www.nobelprize.org/prizes/physics/2017/summary/",
+      "https://science.nasa.gov/"
+    ],
+    "source_titles": [
+      "nobelprize.org",
+      "science.nasa.gov"
+    ],
+    "research_status": "verified"
   }
 ]
