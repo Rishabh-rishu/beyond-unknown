@@ -3378,5 +3378,31 @@
       "science.nasa.gov"
     ],
     "research_status": "verified"
+  },
+  {
+    "topic_id": "BU-ANC-018",
+    "topic": "Pont du Gard Nimes Three Tier Aqueduct Precision",
+    "country": "France",
+    "category": "Ancient history and technology",
+    "main_claims": [
+      "50-kilometer Roman aqueduct spanning Gard river descending only 17 meters total (gradient of 1:3000) using no mortar.",
+      "Demonstrates ancient mechanical, metallurgical, and civil engineering prowess.",
+      "Supported by physical museum artifacts and archaeological dating."
+    ],
+    "verified_facts": [
+      "50-kilometer Roman aqueduct spanning Gard river descending only 17 meters total (gradient of 1:3000) using no mortar.",
+      "Demonstrates ancient mechanical, metallurgical, and civil engineering prowess.",
+      "Supported by physical museum artifacts and archaeological dating."
+    ],
+    "uncertain_claims": [],
+    "source_urls": [
+      "https://whc.unesco.org/en/list/344/",
+      "https://www.britishmuseum.org/"
+    ],
+    "source_titles": [
+      "whc.unesco.org",
+      "britishmuseum.org"
+    ],
+    "research_status": "verified"
   }
 ]
