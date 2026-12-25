@@ -3534,5 +3534,31 @@
       "science.nasa.gov"
     ],
     "research_status": "verified"
+  },
+  {
+    "topic_id": "BU-ANC-020",
+    "topic": "Trajan Column Spiral Marble Relief Narrative",
+    "country": "Italy",
+    "category": "Ancient history and technology",
+    "main_claims": [
+      "Carrara marble column depicting Dacian wars carved in continuous 190-meter frieze wrapping 23 times up the shaft.",
+      "Demonstrates ancient mechanical, metallurgical, and civil engineering prowess.",
+      "Supported by physical museum artifacts and archaeological dating."
+    ],
+    "verified_facts": [
+      "Carrara marble column depicting Dacian wars carved in continuous 190-meter frieze wrapping 23 times up the shaft.",
+      "Demonstrates ancient mechanical, metallurgical, and civil engineering prowess.",
+      "Supported by physical museum artifacts and archaeological dating."
+    ],
+    "uncertain_claims": [],
+    "source_urls": [
+      "https://www.britannica.com/topic/Trajans-Column",
+      "https://www.britishmuseum.org/"
+    ],
+    "source_titles": [
+      "britannica.com",
+      "britishmuseum.org"
+    ],
+    "research_status": "verified"
   }
 ]
