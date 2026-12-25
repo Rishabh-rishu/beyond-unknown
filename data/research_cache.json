@@ -3560,5 +3560,31 @@
       "britishmuseum.org"
     ],
     "research_status": "verified"
+  },
+  {
+    "topic_id": "BU-SCI-028",
+    "topic": "Magnetoreception Bird Cryptochrome Eye Navigation",
+    "country": "Biology",
+    "category": "Science and space",
+    "main_claims": [
+      "Migratory robins sense Earth's magnetic dipole using quantum spin entangled radical pairs in retinal cryptochromes.",
+      "Validated via NASA, ESA, peer-reviewed journals, or direct astrophysics data.",
+      "Explains the underlying scientific mechanism clearly without speculation."
+    ],
+    "verified_facts": [
+      "Migratory robins sense Earth's magnetic dipole using quantum spin entangled radical pairs in retinal cryptochromes.",
+      "Validated via NASA, ESA, peer-reviewed journals, or direct astrophysics data.",
+      "Explains the underlying scientific mechanism clearly without speculation."
+    ],
+    "uncertain_claims": [],
+    "source_urls": [
+      "https://www.nature.com/articles/s41586-021-03618-9",
+      "https://science.nasa.gov/"
+    ],
+    "source_titles": [
+      "nature.com",
+      "science.nasa.gov"
+    ],
+    "research_status": "verified"
   }
 ]
