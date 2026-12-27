@@ -3238,5 +3238,21 @@
       "https://www.usgs.gov/",
       "https://www.usgs.gov/"
     ]
+  },
+  {
+    "id": "BU-IND-181",
+    "title": "Kailasa Temple Underground Secret Tunnels",
+    "normalized_title": "kailasa_temple_underground_secret_tunnels",
+    "category": "Hidden India",
+    "country": "India",
+    "slot": "morning",
+    "core_facts": [
+      "Top-down monolithic basalt rock carving.",
+      "Over 200,000 tonnes excavated."
+    ],
+    "fact_angle": "Ancient engineering marvel.",
+    "primary_sources": [
+      "https://whc.unesco.org/en/list/242/"
+    ]
   }
 ]

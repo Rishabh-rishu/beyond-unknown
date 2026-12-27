@@ -3638,5 +3638,83 @@
       "science.nasa.gov"
     ],
     "research_status": "verified"
+  },
+  {
+    "topic_id": "BU-ANC-022",
+    "topic": "Sutton Hoo Anglo-Saxon Ship Burial Gold Garnet Cloisonne",
+    "country": "UK",
+    "category": "Ancient history and technology",
+    "main_claims": [
+      "Intact 27-meter oak burial ship yielding an iconic crested iron helmet and Sri Lankan garnet jewelry in Suffolk.",
+      "Demonstrates ancient mechanical, metallurgical, and civil engineering prowess.",
+      "Supported by physical museum artifacts and archaeological dating."
+    ],
+    "verified_facts": [],
+    "uncertain_claims": [
+      "Intact 27-meter oak burial ship yielding an iconic crested iron helmet and Sri Lankan garnet jewelry in Suffolk.",
+      "Demonstrates ancient mechanical, metallurgical, and civil engineering prowess.",
+      "Supported by physical museum artifacts and archaeological dating."
+    ],
+    "source_urls": [
+      "https://www.britishmuseum.org/collection/death-and-memory/sutton-hoo",
+      "https://www.britishmuseum.org/"
+    ],
+    "source_titles": [
+      "britishmuseum.org",
+      "britishmuseum.org"
+    ],
+    "research_status": "rejected"
+  },
+  {
+    "topic_id": "BU-ANC-023",
+    "topic": "Staffordshire Hoard Anglo-Saxon Martial Gold",
+    "country": "UK",
+    "category": "Ancient history and technology",
+    "main_claims": [
+      "Over 4,000 fragments of 7th-century war gear, sword pommels, and biblical gold crosses unearthed in farm field.",
+      "Demonstrates ancient mechanical, metallurgical, and civil engineering prowess.",
+      "Supported by physical museum artifacts and archaeological dating."
+    ],
+    "verified_facts": [],
+    "uncertain_claims": [
+      "Over 4,000 fragments of 7th-century war gear, sword pommels, and biblical gold crosses unearthed in farm field.",
+      "Demonstrates ancient mechanical, metallurgical, and civil engineering prowess.",
+      "Supported by physical museum artifacts and archaeological dating."
+    ],
+    "source_urls": [
+      "https://www.britishmuseum.org/",
+      "https://www.britishmuseum.org/"
+    ],
+    "source_titles": [
+      "britishmuseum.org",
+      "britishmuseum.org"
+    ],
+    "research_status": "rejected"
+  },
+  {
+    "topic_id": "BU-ANC-024",
+    "topic": "Bayeux Tapestry Romanesque Embroidered Linen Chronicle",
+    "country": "France",
+    "category": "Ancient history and technology",
+    "main_claims": [
+      "70-meter embroidered wool on linen recording Norman Conquest of 1066 including the appearance of Halley's Comet.",
+      "Demonstrates ancient mechanical, metallurgical, and civil engineering prowess.",
+      "Supported by physical museum artifacts and archaeological dating."
+    ],
+    "verified_facts": [
+      "70-meter embroidered wool on linen recording Norman Conquest of 1066 including the appearance of Halley's Comet.",
+      "Demonstrates ancient mechanical, metallurgical, and civil engineering prowess.",
+      "Supported by physical museum artifacts and archaeological dating."
+    ],
+    "uncertain_claims": [],
+    "source_urls": [
+      "https://whc.unesco.org/en/list/",
+      "https://www.britishmuseum.org/"
+    ],
+    "source_titles": [
+      "whc.unesco.org",
+      "britishmuseum.org"
+    ],
+    "research_status": "verified"
   }
 ]
