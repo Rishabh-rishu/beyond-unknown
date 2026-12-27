@@ -3716,5 +3716,57 @@
       "britishmuseum.org"
     ],
     "research_status": "verified"
+  },
+  {
+    "topic_id": "BU-SCI-030",
+    "topic": "Pluto Sputnik Planitia Convective Nitrogen Ice",
+    "country": "Space",
+    "category": "Science and space",
+    "main_claims": [
+      "New Horizons revealed Pluto's heart is a 1000-kilometer churning glacier of liquid and convective nitrogen ice.",
+      "Validated via NASA, ESA, peer-reviewed journals, or direct astrophysics data.",
+      "Explains the underlying scientific mechanism clearly without speculation."
+    ],
+    "verified_facts": [],
+    "uncertain_claims": [
+      "New Horizons revealed Pluto's heart is a 1000-kilometer churning glacier of liquid and convective nitrogen ice.",
+      "Validated via NASA, ESA, peer-reviewed journals, or direct astrophysics data.",
+      "Explains the underlying scientific mechanism clearly without speculation."
+    ],
+    "source_urls": [
+      "https://science.nasa.gov/mission/new-horizons/",
+      "https://science.nasa.gov/"
+    ],
+    "source_titles": [
+      "science.nasa.gov",
+      "science.nasa.gov"
+    ],
+    "research_status": "rejected"
+  },
+  {
+    "topic_id": "BU-SCI-031",
+    "topic": "Venus Phosphine Gas Atmospheric Controversy",
+    "country": "Space",
+    "category": "Science and space",
+    "main_claims": [
+      "ALMA telescope detected millimeter absorption spectral lines debated as potential anaerobic microbial phosphine.",
+      "Validated via NASA, ESA, peer-reviewed journals, or direct astrophysics data.",
+      "Explains the underlying scientific mechanism clearly without speculation."
+    ],
+    "verified_facts": [
+      "ALMA telescope detected millimeter absorption spectral lines debated as potential anaerobic microbial phosphine.",
+      "Validated via NASA, ESA, peer-reviewed journals, or direct astrophysics data.",
+      "Explains the underlying scientific mechanism clearly without speculation."
+    ],
+    "uncertain_claims": [],
+    "source_urls": [
+      "https://www.nature.com/articles/s41550-020-1174-4",
+      "https://science.nasa.gov/"
+    ],
+    "source_titles": [
+      "nature.com",
+      "science.nasa.gov"
+    ],
+    "research_status": "verified"
   }
 ]

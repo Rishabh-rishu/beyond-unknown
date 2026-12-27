@@ -162,5 +162,9 @@
   {
     "topic_id": "BU-ANC-023",
     "reason": "Failed factual verification"
+  },
+  {
+    "topic_id": "BU-SCI-030",
+    "reason": "Failed factual verification"
   }
 ]
