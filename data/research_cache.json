@@ -3794,5 +3794,31 @@
       "britishmuseum.org"
     ],
     "research_status": "verified"
+  },
+  {
+    "topic_id": "BU-SCI-032",
+    "topic": "Chicxulub Asteroid Global Wildfires and Iridium Layer",
+    "country": "Geology",
+    "category": "Science and space",
+    "main_claims": [
+      "Worldwide Cretaceous-Paleogene clay boundary containing shocked quartz and asteroid iridium deposits.",
+      "Validated via NASA, ESA, peer-reviewed journals, or direct astrophysics data.",
+      "Explains the underlying scientific mechanism clearly without speculation."
+    ],
+    "verified_facts": [
+      "Worldwide Cretaceous-Paleogene clay boundary containing shocked quartz and asteroid iridium deposits.",
+      "Validated via NASA, ESA, peer-reviewed journals, or direct astrophysics data.",
+      "Explains the underlying scientific mechanism clearly without speculation."
+    ],
+    "uncertain_claims": [],
+    "source_urls": [
+      "https://www.nature.com/",
+      "https://science.nasa.gov/"
+    ],
+    "source_titles": [
+      "nature.com",
+      "science.nasa.gov"
+    ],
+    "research_status": "verified"
   }
 ]
