@@ -3768,5 +3768,31 @@
       "science.nasa.gov"
     ],
     "research_status": "verified"
+  },
+  {
+    "topic_id": "BU-ANC-025",
+    "topic": "Dover Bronze Age Boat Oldest Seagoing Plank Vessel",
+    "country": "UK",
+    "category": "Ancient history and technology",
+    "main_claims": [
+      "3500-year-old oak plank boat stitched with yew withies and caulked with moss and beeswax discovered in Kent.",
+      "Demonstrates ancient mechanical, metallurgical, and civil engineering prowess.",
+      "Supported by physical museum artifacts and archaeological dating."
+    ],
+    "verified_facts": [
+      "3500-year-old oak plank boat stitched with yew withies and caulked with moss and beeswax discovered in Kent.",
+      "Demonstrates ancient mechanical, metallurgical, and civil engineering prowess.",
+      "Supported by physical museum artifacts and archaeological dating."
+    ],
+    "uncertain_claims": [],
+    "source_urls": [
+      "https://www.britannica.com/",
+      "https://www.britishmuseum.org/"
+    ],
+    "source_titles": [
+      "britannica.com",
+      "britishmuseum.org"
+    ],
+    "research_status": "verified"
   }
 ]
