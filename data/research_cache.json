@@ -3846,5 +3846,57 @@
       "britishmuseum.org"
     ],
     "research_status": "verified"
+  },
+  {
+    "topic_id": "BU-SCI-033",
+    "topic": "Hubble Tension Expanding Universe Discrepancy",
+    "country": "Space",
+    "category": "Science and space",
+    "main_claims": [
+      "CMB measurements predict 67 km/s/Mpc expansion while Cepheid variable stars measure 73 km/s/Mpc.",
+      "Validated via NASA, ESA, peer-reviewed journals, or direct astrophysics data.",
+      "Explains the underlying scientific mechanism clearly without speculation."
+    ],
+    "verified_facts": [],
+    "uncertain_claims": [
+      "CMB measurements predict 67 km/s/Mpc expansion while Cepheid variable stars measure 73 km/s/Mpc.",
+      "Validated via NASA, ESA, peer-reviewed journals, or direct astrophysics data.",
+      "Explains the underlying scientific mechanism clearly without speculation."
+    ],
+    "source_urls": [
+      "https://science.nasa.gov/mission/hubble/",
+      "https://science.nasa.gov/"
+    ],
+    "source_titles": [
+      "science.nasa.gov",
+      "science.nasa.gov"
+    ],
+    "research_status": "rejected"
+  },
+  {
+    "topic_id": "BU-SCI-034",
+    "topic": "Zombie Snail Leucochloridium Parasite Hijack",
+    "country": "Biology",
+    "category": "Science and space",
+    "main_claims": [
+      "Parasitic flatworm pulses inside snail eye stalks mimicking caterpillars to get eaten by birds to reproduce.",
+      "Validated via NASA, ESA, peer-reviewed journals, or direct astrophysics data.",
+      "Explains the underlying scientific mechanism clearly without speculation."
+    ],
+    "verified_facts": [
+      "Parasitic flatworm pulses inside snail eye stalks mimicking caterpillars to get eaten by birds to reproduce.",
+      "Validated via NASA, ESA, peer-reviewed journals, or direct astrophysics data.",
+      "Explains the underlying scientific mechanism clearly without speculation."
+    ],
+    "uncertain_claims": [],
+    "source_urls": [
+      "https://www.britannica.com/",
+      "https://science.nasa.gov/"
+    ],
+    "source_titles": [
+      "britannica.com",
+      "science.nasa.gov"
+    ],
+    "research_status": "verified"
   }
 ]
