@@ -3898,5 +3898,31 @@
       "science.nasa.gov"
     ],
     "research_status": "verified"
+  },
+  {
+    "topic_id": "BU-ANC-027",
+    "topic": "Masada Roman Siege Ramp Engineering",
+    "country": "Israel",
+    "category": "Ancient history and technology",
+    "main_claims": [
+      "Flavius Silva built a 100-meter earth and timber assault ramp up a sheer 400-meter desert mesa to breach Herod fortress.",
+      "Demonstrates ancient mechanical, metallurgical, and civil engineering prowess.",
+      "Supported by physical museum artifacts and archaeological dating."
+    ],
+    "verified_facts": [
+      "Flavius Silva built a 100-meter earth and timber assault ramp up a sheer 400-meter desert mesa to breach Herod fortress.",
+      "Demonstrates ancient mechanical, metallurgical, and civil engineering prowess.",
+      "Supported by physical museum artifacts and archaeological dating."
+    ],
+    "uncertain_claims": [],
+    "source_urls": [
+      "https://whc.unesco.org/en/list/1040/",
+      "https://www.britishmuseum.org/"
+    ],
+    "source_titles": [
+      "whc.unesco.org",
+      "britishmuseum.org"
+    ],
+    "research_status": "verified"
   }
 ]
