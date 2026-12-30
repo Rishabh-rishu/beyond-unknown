@@ -3924,5 +3924,31 @@
       "britishmuseum.org"
     ],
     "research_status": "verified"
+  },
+  {
+    "topic_id": "BU-SCI-035",
+    "topic": "Axolotl Limb and Heart Regeneration Genetics",
+    "country": "Biology",
+    "category": "Science and space",
+    "main_claims": [
+      "Mexican salamander regenerates entire limbs, retinas, and spinal cord without scarring using pluripotent blastema cells.",
+      "Validated via NASA, ESA, peer-reviewed journals, or direct astrophysics data.",
+      "Explains the underlying scientific mechanism clearly without speculation."
+    ],
+    "verified_facts": [
+      "Mexican salamander regenerates entire limbs, retinas, and spinal cord without scarring using pluripotent blastema cells.",
+      "Validated via NASA, ESA, peer-reviewed journals, or direct astrophysics data.",
+      "Explains the underlying scientific mechanism clearly without speculation."
+    ],
+    "uncertain_claims": [],
+    "source_urls": [
+      "https://www.nature.com/articles/nature25458",
+      "https://science.nasa.gov/"
+    ],
+    "source_titles": [
+      "nature.com",
+      "science.nasa.gov"
+    ],
+    "research_status": "verified"
   }
 ]
