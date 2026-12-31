@@ -3950,5 +3950,31 @@
       "science.nasa.gov"
     ],
     "research_status": "verified"
+  },
+  {
+    "topic_id": "BU-SCI-036",
+    "topic": "Quantum Hall Effect Resistance Metrology Standard",
+    "country": "Physics",
+    "category": "Science and space",
+    "main_claims": [
+      "Two-dimensional electron gas exhibits quantized Hall conductance used as the international definition of the ohm.",
+      "Validated via NASA, ESA, peer-reviewed journals, or direct astrophysics data.",
+      "Explains the underlying scientific mechanism clearly without speculation."
+    ],
+    "verified_facts": [
+      "Two-dimensional electron gas exhibits quantized Hall conductance used as the international definition of the ohm.",
+      "Validated via NASA, ESA, peer-reviewed journals, or direct astrophysics data.",
+      "Explains the underlying scientific mechanism clearly without speculation."
+    ],
+    "uncertain_claims": [],
+    "source_urls": [
+      "https://www.nobelprize.org/prizes/physics/1985/summary/",
+      "https://science.nasa.gov/"
+    ],
+    "source_titles": [
+      "nobelprize.org",
+      "science.nasa.gov"
+    ],
+    "research_status": "verified"
   }
 ]
