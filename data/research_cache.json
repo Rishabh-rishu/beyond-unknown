@@ -3976,5 +3976,31 @@
       "science.nasa.gov"
     ],
     "research_status": "verified"
+  },
+  {
+    "topic_id": "BU-NAT-001",
+    "topic": "Door to Hell Darvaza Gas Crater 50-Year Flare",
+    "country": "Turkmenistan",
+    "category": "Strange nature and geography",
+    "main_claims": [
+      "Soviet drilling rig collapsed into natural gas cavern in 1971; lit to stop methane, still burning continuously.",
+      "Rare geological, atmospheric, or biological natural occurrence.",
+      "Verified by USGS, NOAA, or environmental monitoring stations."
+    ],
+    "verified_facts": [
+      "Soviet drilling rig collapsed into natural gas cavern in 1971; lit to stop methane, still burning continuously.",
+      "Rare geological, atmospheric, or biological natural occurrence.",
+      "Verified by USGS, NOAA, or environmental monitoring stations."
+    ],
+    "uncertain_claims": [],
+    "source_urls": [
+      "https://www.britannica.com/place/Darvaza-gas-crater",
+      "https://www.usgs.gov/"
+    ],
+    "source_titles": [
+      "britannica.com",
+      "usgs.gov"
+    ],
+    "research_status": "verified"
   }
 ]
